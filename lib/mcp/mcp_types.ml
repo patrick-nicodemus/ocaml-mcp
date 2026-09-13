@@ -1,9 +1,9 @@
 module Protocol = struct
-  let latest_version = "2025-06-18"
-  let default_negotiated_version = "2025-03-26"
+  let latest_version = "2025-11-25"
+  let default_negotiated_version = "2025-11-25"
 
   let supported_versions =
-    [ "2025-06-18"; "2025-03-26"; "2024-11-05"; "2024-10-07" ]
+    [ "2025-11-25"; "2025-06-18"; "2025-03-26"; "2024-11-05"; "2024-10-07" ]
 
   let jsonrpc_version = "2.0"
 end
