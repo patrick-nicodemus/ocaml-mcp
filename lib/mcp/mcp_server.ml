@@ -112,11 +112,15 @@ let handle_request (server : t) (id : Jsonrpc.Id.t) (request : Request.t) :
             | Ok custom_result ->
                 server.initialized <- true;
                 (* Merge custom result with defaults, ensuring protocol version and capabilities are preserved *)
+                let negotiated_version =
+                  if List.mem params.protocol_version Protocol.supported_versions
+                  then params.protocol_version
+                  else Protocol.latest_version
+                in
                 let merged_result =
                   {
                     custom_result with
-                    Request.Initialize.protocol_version =
-                      params.protocol_version;
+                    Request.Initialize.protocol_version = negotiated_version;
                     capabilities = server.server_capabilities;
                     server_info = server.server_info;
                   }
