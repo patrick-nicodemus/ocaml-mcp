@@ -4,26 +4,3 @@
  (name mcp_client)
  (modules mcp_client)
  (libraries mcp mcp-eio eio eio_main jsonrpc yojson))
-
-(executable
- (public_name ocaml-mcp-server)
- (package ocaml-mcp-server)
- (name ocaml_mcp_server)
- (modules ocaml_mcp_server)
- (libraries
-  unix
-  mcp
-  mcp-eio
-  ocaml-mcp-server
-  eio
-  eio_main
-  logs
-  logs.fmt
-  logs.threaded
-  fmt
-  fmt.tty
-  fmt.cli
-  logs.cli
-  cmdliner
-  jsonrpc
-  yojson))

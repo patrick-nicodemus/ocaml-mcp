@@ -15,9 +15,9 @@ depends: [
   "logs"
   "jsonrpc"
   "jsonschema"
+  "base64"
   "yojson" {>= "3.0.0"}
   "ppx_deriving_yojson"
-  "logs"
   "re"
   "alcotest" {with-test}
   "odoc" {with-doc}

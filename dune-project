@@ -25,9 +25,9 @@
   logs
   jsonrpc
   jsonschema
+  base64
   (yojson (>= 3.0.0))
   ppx_deriving_yojson
-  logs
   re
   (alcotest :with-test))
  (tags
@@ -45,10 +45,3 @@
   http
   cohttp-eio
   (eio_main :with-test)))
-
-(package
- (name ocaml-mcp-server)
- (synopsis "MCP server providing tools for OCaml development")
- (description
-  "An MCP (Model Context Protocol) server that provides tools for OCaml development, including integration with dune build system.")
- (depends ocaml mcp mcp-eio eio_main ocaml-platform-sdk cmdliner))

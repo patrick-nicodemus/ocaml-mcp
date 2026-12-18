@@ -1,0 +1,93 @@
+lib: [
+  "_build/install/default/lib/mcp/META"
+  "_build/install/default/lib/mcp/dune-package"
+  "_build/install/default/lib/mcp/mcp.a"
+  "_build/install/default/lib/mcp/mcp.cma"
+  "_build/install/default/lib/mcp/mcp.cmi"
+  "_build/install/default/lib/mcp/mcp.cmt"
+  "_build/install/default/lib/mcp/mcp.cmti"
+  "_build/install/default/lib/mcp/mcp.cmx"
+  "_build/install/default/lib/mcp/mcp.cmxa"
+  "_build/install/default/lib/mcp/mcp.ml"
+  "_build/install/default/lib/mcp/mcp.mli"
+  "_build/install/default/lib/mcp/mcp__.cmi"
+  "_build/install/default/lib/mcp/mcp__.cmt"
+  "_build/install/default/lib/mcp/mcp__.cmx"
+  "_build/install/default/lib/mcp/mcp__.ml"
+  "_build/install/default/lib/mcp/mcp__Mcp_client.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_client.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_client.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_client.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_meta.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_meta.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_meta.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_meta.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_notification.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_notification.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_notification.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_notification.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_protocol.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_protocol.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_protocol.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_protocol.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_request.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_request.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_request.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_request.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_server.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_server.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_server.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_server.cmx"
+  "_build/install/default/lib/mcp/mcp__Mcp_types.cmi"
+  "_build/install/default/lib/mcp/mcp__Mcp_types.cmt"
+  "_build/install/default/lib/mcp/mcp__Mcp_types.cmti"
+  "_build/install/default/lib/mcp/mcp__Mcp_types.cmx"
+  "_build/install/default/lib/mcp/mcp_client.ml"
+  "_build/install/default/lib/mcp/mcp_client.mli"
+  "_build/install/default/lib/mcp/mcp_meta.ml"
+  "_build/install/default/lib/mcp/mcp_meta.mli"
+  "_build/install/default/lib/mcp/mcp_notification.ml"
+  "_build/install/default/lib/mcp/mcp_notification.mli"
+  "_build/install/default/lib/mcp/mcp_protocol.ml"
+  "_build/install/default/lib/mcp/mcp_protocol.mli"
+  "_build/install/default/lib/mcp/mcp_request.ml"
+  "_build/install/default/lib/mcp/mcp_request.mli"
+  "_build/install/default/lib/mcp/mcp_server.ml"
+  "_build/install/default/lib/mcp/mcp_server.mli"
+  "_build/install/default/lib/mcp/mcp_types.ml"
+  "_build/install/default/lib/mcp/mcp_types.mli"
+  "_build/install/default/lib/mcp/opam"
+  "_build/install/default/lib/mcp/sdk/common.ml" {"sdk/common.ml"}
+  "_build/install/default/lib/mcp/sdk/json_schema.ml" {"sdk/json_schema.ml"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.a" {"sdk/mcp_sdk.a"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cma" {"sdk/mcp_sdk.cma"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmi" {"sdk/mcp_sdk.cmi"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmt" {"sdk/mcp_sdk.cmt"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmti" {"sdk/mcp_sdk.cmti"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmx" {"sdk/mcp_sdk.cmx"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmxa" {"sdk/mcp_sdk.cmxa"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.ml" {"sdk/mcp_sdk.ml"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.mli" {"sdk/mcp_sdk.mli"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__.cmi" {"sdk/mcp_sdk__.cmi"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__.cmt" {"sdk/mcp_sdk__.cmt"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__.cmx" {"sdk/mcp_sdk__.cmx"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__.ml" {"sdk/mcp_sdk__.ml"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Common.cmi" {"sdk/mcp_sdk__Common.cmi"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Common.cmt" {"sdk/mcp_sdk__Common.cmt"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Common.cmx" {"sdk/mcp_sdk__Common.cmx"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Json_schema.cmi" {"sdk/mcp_sdk__Json_schema.cmi"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Json_schema.cmt" {"sdk/mcp_sdk__Json_schema.cmt"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Json_schema.cmx" {"sdk/mcp_sdk__Json_schema.cmx"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Server.cmi" {"sdk/mcp_sdk__Server.cmi"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Server.cmt" {"sdk/mcp_sdk__Server.cmt"}
+  "_build/install/default/lib/mcp/sdk/mcp_sdk__Server.cmx" {"sdk/mcp_sdk__Server.cmx"}
+  "_build/install/default/lib/mcp/sdk/server.ml" {"sdk/server.ml"}
+]
+libexec: [
+  "_build/install/default/lib/mcp/mcp.cmxs"
+  "_build/install/default/lib/mcp/sdk/mcp_sdk.cmxs" {"sdk/mcp_sdk.cmxs"}
+]
+doc: [
+  "_build/install/default/doc/mcp/LICENSE"
+  "_build/install/default/doc/mcp/README.md"
+]

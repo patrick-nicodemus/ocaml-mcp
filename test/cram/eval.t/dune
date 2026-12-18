@@ -1,4 +1,0 @@
-(cram
- (deps
-  %{bin:ocaml-mcp-server}
-  %{bin:mcp}))
